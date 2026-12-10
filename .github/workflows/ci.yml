@@ -32,7 +32,7 @@ jobs:
       - name: Skip the heavy steps on docs-only changes
         id: scope
         run: node scripts/ci-scope.mjs code
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         if: steps.scope.outputs.run == 'true'
         with:
           node-version: ${{ matrix.node }}
@@ -73,7 +73,7 @@ jobs:
       - name: Scope this job to browser/record changes
         id: scope
         run: node scripts/ci-scope.mjs browser
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         if: steps.scope.outputs.run == 'true'
         with:
           node-version: '24'
@@ -120,7 +120,7 @@ jobs:
       - name: Scope this job to record changes
         id: scope
         run: node scripts/ci-scope.mjs record
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         if: steps.scope.outputs.run == 'true'
         with:
           node-version: '24'
@@ -147,7 +147,7 @@ jobs:
       - name: Skip the heavy steps on docs-only changes
         id: scope
         run: node scripts/ci-scope.mjs code
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         if: steps.scope.outputs.run == 'true'
         with:
           node-version: '24'
@@ -185,7 +185,7 @@ jobs:
       - name: Scope this job to overlay changes
         id: scope
         run: node scripts/ci-scope.mjs overlay
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         if: steps.scope.outputs.run == 'true'
         with:
           node-version: '24'
@@ -272,7 +272,7 @@ jobs:
       - name: Scope this job to statusbar changes
         id: scope
         run: node scripts/ci-scope.mjs statusbar
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         if: steps.scope.outputs.run == 'true'
         with:
           node-version: '24'
